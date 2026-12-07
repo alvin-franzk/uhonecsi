@@ -27,7 +27,7 @@
     {
         "id": "BillingPayments",
         "title": "Billing & Payments",
-        "enabled": false
+        "enabled": true
     },
     {
         "id": "EmailTemplates",
